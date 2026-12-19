@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Todo App",
+			"type": "shell",
+			"command": "npm",
+			"windows": { "command": "npm.cmd" },
+			"args": [
+				"run",
+				"dev"
+			],
+			"isBackground": true
+		}
+	]
+}

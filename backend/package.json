@@ -1,0 +1,19 @@
+{
+  "name": "daymark-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "reset-password": "node --env-file-if-exists=.env src/reset-password.js",
+    "test": "node --env-file-if-exists=.env --test"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "mongodb": "^6.18.0",
+    "zod": "^4.1.0"
+  }
+}
